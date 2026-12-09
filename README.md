@@ -15,6 +15,18 @@ Interaktywny magazyn materiałów działający w przeglądarce telefonu — odwz
 
 Dane zapisują się w pamięci przeglądarki telefonu (localStorage). Żeby przenieść stan na inne urządzenie, użyj eksportu/importu w menu ⋮.
 
+## 🪵 Skrzynie (plany budowy skrzyń)
+
+Druga aplikacja w tym repozytorium: **https://szligor.github.io/Dalpack/skrzynie/**
+
+- Wpisujesz numer, ilość i wymiary zewnętrzne skrzyni, układ (ściany zewnętrzne z odbojnicami albo czoła do ziemi), płytę, deski i krawędziaki.
+- Aplikacja rysuje plan jak nasze karty: **Schemat**, **Płyty** (rozkrój OSB), **Budowa** (Podstawa, Ściana, Czoło, Wieko, Złożenie z krokami) i **Cięcie** (lista do ukośnicy i z ilu desek/krawędziaków ciąć).
+- **Wyślij obraz** robi PNG z bieżącej strony i otwiera menu Udostępnij (WhatsApp). **PDF całości** drukuje wszystkie strony.
+- Działa offline, dane zostają w telefonie; kopia zapasowa do pliku na liście skrzyń.
+- Na iPhonie: Safari → Udostępnij → „Do ekranu początkowego”. Uwaga: skrzynie zapisane w Safari i w aplikacji z ekranu początkowego to dwa osobne schowki.
+
+Źródła i budowanie: `skrzynie-src/`.
+
 ## Jak otworzyć na telefonie
 
 Aplikacja jest opublikowana na GitHub Pages: **https://szligor.github.io/Dalpack/**
